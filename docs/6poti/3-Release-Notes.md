@@ -7,7 +7,7 @@ description: Release Notes
 
 # Releases (Newest to Oldest)  
 
-## POTI 2.4.1 - 11-XX-2026
+## POTI 2.4.1 - 12-XX-2026
 
 ### Save Safe? Yes
 
@@ -26,13 +26,13 @@ description: Release Notes
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
-   * 2.7 to 2.7.4
+   * 2.7 to 2.7.7
 2. [S4V3R - Simple Automatic Saves](https://www.nexusmods.com/morrowind/mods/59665)
    * 1.4 to 1.5
 3. [(OpenMW) UI Toolkit](https://www.nexusmods.com/morrowind/mods/60303)
-   * 1.1 to 1.4.3
+   * 1.1 to 1.4.17
 4. [Tamriel Rebuilt](https://www.nexusmods.com/morrowind/mods/42145)
-   * 26.08.23 to 26.09.27
+   * 26.08.23 to 26.11.19
 5. [Unique Velothi Interiors](https://www.nexusmods.com/morrowind/mods/57515)
    * 0.7 to 0.8
 6. [Diverse Blood OpenMW Lua](https://www.nexusmods.com/morrowind/mods/59776)
@@ -107,6 +107,16 @@ description: Release Notes
     * 1.03 to 2.0
 41. [The Soggy Muffin](https://www.nexusmods.com/morrowind/mods/56717)
     * 2.96 to 2.98
+42. [Follower Detection Util (OpenMW)](https://www.nexusmods.com/morrowind/mods/58053)
+    * 2.0 to 3.1
+43. [Static Switching System](https://www.nexusmods.com/morrowind/mods/57282)
+    * 1.0 to 1.1
+44. [Distant Landscapes of Tamriel](https://www.nexusmods.com/morrowind/mods/58155)
+    * 4.0 to 4.1
+45. [Morrowind Enhanced Textures](https://www.nexusmods.com/morrowind/mods/46221)
+    * 6.1 to 7.0.2
+46. [Patch for Purists](https://www.nexusmods.com/morrowind/mods/45096)
+    * 5.0.6 to 5.0.7
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
