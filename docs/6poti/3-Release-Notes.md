@@ -23,6 +23,9 @@ description: Release Notes
 9. [Arcane Miscasts](https://www.nexusmods.com/morrowind/mods/60494)
 10. [Fence it (OpenMW)](https://www.nexusmods.com/morrowind/mods/60561)
 11. [Pelagiad Quest Pack - Adanja](https://www.nexusmods.com/morrowind/mods/60644)
+12. [Menacing Creatures and Bosses - Additional Creatures](https://www.nexusmods.com/morrowind/mods/59200)
+13. [Menacing Creatures and Bosses - Dreveni Hlaren](https://www.nexusmods.com/morrowind/mods/59200)
+14. [Menacing Creatures and Bosses - Draramu Hloran](https://www.nexusmods.com/morrowind/mods/59200)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
@@ -36,7 +39,7 @@ description: Release Notes
 5. [Unique Velothi Interiors](https://www.nexusmods.com/morrowind/mods/57515)
    * 0.7 to 0.8
 6. [Diverse Blood OpenMW Lua](https://www.nexusmods.com/morrowind/mods/59776)
-   * 2.4 to 2.4.1
+   * 2.4 to 2.4.2
 7. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
    * 1.15c to 1.16a
 8. [Voice of the Nerevarine - Vanilla Voicelines (OpenMW)](https://www.nexusmods.com/morrowind/mods/59486)
@@ -117,6 +120,22 @@ description: Release Notes
     * 6.1 to 7.0.2
 46. [Patch for Purists](https://www.nexusmods.com/morrowind/mods/45096)
     * 5.0.6 to 5.0.7
+47. [(OpenMW) Leave The Lights Off](https://www.nexusmods.com/morrowind/mods/57510)
+    * 3.1 to 3.3
+49. [OpenMW Visible Rings](https://www.nexusmods.com/morrowind/mods/55623)
+    * 1.07a to 1.10
+50. [OpenMW Impact Effects Patch](https://www.nexusmods.com/morrowind/mods/56176)
+    * 1.2 to 1.4
+51. [OpenMW Dynamic Actors](https://www.nexusmods.com/morrowind/mods/54782)
+    * 1.37b to 1.37e
+52. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
+    * 1.16a to 1.16d
+53. [Harder Better Faster Stronger (HBFS) (OpenMW)](https://www.nexusmods.com/morrowind/mods/55542)
+    * 3.0.2 to 3.2.2
+54. [Menacing Creatures and Bosses - Base Creatures](https://www.nexusmods.com/morrowind/mods/59200)
+    * 1.3 to 1.3.1
+55. [Menacing Creatures and Bosses - TR & PT Creatures](https://www.nexusmods.com/morrowind/mods/59200)
+    * 1.3 to 1.3.3
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
