@@ -41,7 +41,7 @@ description: Release Notes
 6. [Diverse Blood OpenMW Lua](https://www.nexusmods.com/morrowind/mods/59776)
    * 2.4 to 2.4.2
 7. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
-   * 1.15c to 1.16a
+   * 1.15c to 1.16d
 8. [Voice of the Nerevarine - Vanilla Voicelines (OpenMW)](https://www.nexusmods.com/morrowind/mods/59486)
    * 3.22 to 3.23
 9. [Better Balanced Taunt and Persuasion (BBTaP) (OpenMW)](https://www.nexusmods.com/morrowind/mods/58903)
@@ -49,21 +49,21 @@ description: Release Notes
 10. [Ultimate Umbra](https://www.nexusmods.com/morrowind/mods/58973)
     * 2.1 to 2.2
 11. [(OpenMW) Alchemy Redone](https://www.nexusmods.com/morrowind/mods/59559)
-    * 2.0.1 to 2.0.2
+    * 2.0.1 to 2.0.5
 12. [Basic Chargen - Alternate Start](https://www.nexusmods.com/morrowind/mods/57525)
     * 3.10 to 3.11
 13. [Brute Force - Lockpicking for Barbarians (OpenMW)](https://www.nexusmods.com/morrowind/mods/57841)
-    * 2.0.1 to 2.0.2
+    * 2.0.1 to 2.0.3
 14. [Fresh Loot (OpenMW)](https://www.nexusmods.com/morrowind/mods/56005)
-    * 3.5.4 to 3.7.3
+    * 3.5.4 to 3.9.2
 15. [Harsh Measures (OpenMW)](https://www.nexusmods.com/morrowind/mods/60316)
-    * 1.02 to 1.05
+    * 1.02 to 1.1.4
 16. [Iron Fist for OpenMW](https://www.nexusmods.com/morrowind/mods/57619)
-    * 3.1 to 3.2
+    * 3.1 to 3.2.1
 17. [Fair Care (OpenMW)](https://www.nexusmods.com/morrowind/mods/55293)
-    * 5.0.6 to 5.3
+    * 5.0.6 to 5.7
 18. [(OpenMW) Interactions Animated](https://www.nexusmods.com/morrowind/mods/59117)
-    * 1.2.3 to 1.2.3.1
+    * 1.2.3 to 1.2.6.1
 19. [Casimir's Legacy](https://www.nexusmods.com/morrowind/mods/59175)
     * 1.0 to 1.01
 20. [Diverse Draugrs](https://www.nexusmods.com/morrowind/mods/56176)
@@ -81,7 +81,7 @@ description: Release Notes
 26. [Interesting Outfits - Cultists](https://www.nexusmods.com/morrowind/mods/51922)
     * 2.6.4 to 2.6.5
 27. [N'Garde - Active Block and Parry (OpenMW)](https://www.nexusmods.com/morrowind/mods/58658)
-    * 1.4.11 to 1.5.8
+    * 1.4.11 to 1.5.10
 28. [Library of Vivec Enhanced](https://www.nexusmods.com/morrowind/mods/50181)
     * 1.6 to 1.9.9.9
 29. [Dwemer Legacy Reforged - Arkngthunch-Sturdumz](https://www.nexusmods.com/morrowind/mods/54807)
@@ -93,19 +93,19 @@ description: Release Notes
 32. [Muffinwind Rebaked](https://www.nexusmods.com/morrowind/mods/59081)
     * 1.71 to 1.73
 33. [Sorry Too Stormy - Bad Weather Service Refusal](https://www.nexusmods.com/morrowind/mods/58941)
-    * 1.1 to 1.2
+    * 1.1 to 1.3
 34. [Merits of Service (OpenMW)](https://www.nexusmods.com/morrowind/mods/57952)
-    * 3.0 to 3.0.1
+    * 3.0 to 3.0.2
 35. [Cat Catchers](https://www.nexusmods.com/morrowind/mods/56869)
-    * 1.4 to 1.4.1
+    * 1.4 to 1.5
 36. [Westly's Faces Refurbished](https://www.nexusmods.com/morrowind/mods/51214)
     * 1.0.7 to 1.0.8
 37. [Interesting Outfits - Ashlanders](https://www.nexusmods.com/morrowind/mods/54099)
     * 1.1.4 to 1.1.5
 38. [Move-Like-This - Directional Attacks (OpenMW)](https://www.nexusmods.com/morrowind/mods/59154)
-    * 2.2.2 to 2.2.3
+    * 2.2.2 to 2.2.4
 39. [(OpenMW) Eating Habits](https://www.nexusmods.com/morrowind/mods/59350)
-    * 1.4.7 to 1.4.8
+    * 1.4.7 to 1.4.9
 40. [Baths of Skyrim Home of the Nords](https://www.nexusmods.com/morrowind/mods/59129)
     * 1.03 to 2.0
 41. [The Soggy Muffin](https://www.nexusmods.com/morrowind/mods/56717)
@@ -128,14 +128,56 @@ description: Release Notes
     * 1.2 to 1.4
 51. [OpenMW Dynamic Actors](https://www.nexusmods.com/morrowind/mods/54782)
     * 1.37b to 1.37e
-52. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
-    * 1.16a to 1.16d
+52. [(OpenMW) Everyday Life of Caius Cosades](https://www.nexusmods.com/morrowind/mods/59345)
+    * 1.1 to 1.2.0.2
 53. [Harder Better Faster Stronger (HBFS) (OpenMW)](https://www.nexusmods.com/morrowind/mods/55542)
     * 3.0.2 to 3.2.2
 54. [Menacing Creatures and Bosses - Base Creatures](https://www.nexusmods.com/morrowind/mods/59200)
     * 1.3 to 1.3.1
 55. [Menacing Creatures and Bosses - TR & PT Creatures](https://www.nexusmods.com/morrowind/mods/59200)
     * 1.3 to 1.3.3
+56. [(OpenMW) Disenchanting](https://www.nexusmods.com/morrowind/mods/57068)
+    * 4.5 to 4.6
+57. [(OpenMW) Crafting Framework](https://www.nexusmods.com/morrowind/mods/57247)
+    * 5.0 to 5.1
+58. [(OpenMW) Simply Mining](https://www.nexusmods.com/morrowind/mods/57177)
+    * 2.9 to 3.0
+59. [(OpenMW) Dangers of Broken Artifacts](https://www.nexusmods.com/morrowind/mods/58356)
+    * 1.1.2 to 1.1.2.1
+60. [Enchanters Recharge (OpenMW)](https://www.nexusmods.com/morrowind/mods/58757)
+    * 1.2 to 2.0
+61. [Follower Commands (OpenMW](https://www.nexusmods.com/morrowind/mods/58818)
+    * 1.1.3 to 1.2
+62. [Friendlier Fire (OpenMW)](https://www.nexusmods.com/morrowind/mods/57975)
+    * 2.5 to 3.0
+63. [(OpenMW) Illegal Necromancy](https://www.nexusmods.com/morrowind/mods/58335)
+    * 1.4 to 1.5.1.1
+64. [Make a Profit (OpenMW)](https://www.nexusmods.com/morrowind/mods/58836)
+    * 1.1 to 2.1
+65. [Sun's Dusk - Needs and Survival (OpenMW)](https://www.nexusmods.com/morrowind/mods/57526)
+    * 1.9.9 to 1.10.2
+66. [Take Cover (OpenMW)](https://www.nexusmods.com/morrowind/mods/54976)
+    * 1.7.1 to 2.0.2
+67. [Unofficial Tamriel Rebuilt Spells (OpenMW 0.51)](https://www.nexusmods.com/morrowind/mods/58693)
+    * 1.7 to 1.8
+68. [Boons and Burdens - OpenMW Background Pack](https://www.nexusmods.com/morrowind/mods/59130)
+    * 3.0 to 3.1
+69. [Community Traits Ported (OpenMW) - Merlord's Backgrounds](https://www.nexusmods.com/morrowind/mods/58704)
+    * 2.0 to 2.1.1
+70. [Reading is Good](https://www.nexusmods.com/morrowind/mods/58333)
+    * 1.2 to 1.3
+71. [Toxicology - Custom Poisoning Skill (OpenMW)](https://www.nexusmods.com/morrowind/mods/58976)
+    * 1.7.1 to 1.7.2
+72. [(OpenMW) Consuming Animated](https://www.nexusmods.com/morrowind/mods/59069)
+    * 2.0.3.1 to 2.1
+73. [(OpenMW) Don't Tread on My Ancestors](https://www.nexusmods.com/morrowind/mods/58985)
+    * 1.0.6 to 1.0.6.1
+74. [Daedric Summoning Days](https://www.nexusmods.com/morrowind/mods/59358)
+    * 1.2 to 1.2.1
+75. [Plaguebearers](https://www.nexusmods.com/morrowind/mods/56176)
+    * 1.1 to 2.0
+76. [Sorry We're Closed - Nighttime Service Refusal](https://www.nexusmods.com/morrowind/mods/56629)
+    * 1.2.1 to 1.3
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
