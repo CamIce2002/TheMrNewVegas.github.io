@@ -71,7 +71,7 @@ description: Release Notes
 21. [Telvanni Mouth Robes](https://www.nexusmods.com/morrowind/mods/60244)
     * 2.0 to 4.0
 22. [Inventory Camera (OpenMW)](https://www.nexusmods.com/morrowind/mods/59968)
-    * 2.1 to 3.0.1
+    * 2.1 to 3.1
 23. [Devilish Horse Riding - Price Patch](https://www.nexusmods.com/morrowind/mods/60312)
     * 1.1 to 1.2
 24. [Interesting Outfits - Tamriel Rebuilt Guards](https://www.nexusmods.com/morrowind/mods/55776)
@@ -216,6 +216,16 @@ description: Release Notes
     * 1.0.1 to 1.0.2
 95. [Telvanni Magister Robes](https://www.nexusmods.com/morrowind/mods/60106)
     * 3.0 to 3
+96. [OpenMW Animated Pickup and Shop Around](https://www.nexusmods.com/morrowind/mods/54585)
+    * 1.29a to 1.30a
+97. [Photo Mode for OpenMW](https://www.nexusmods.com/morrowind/mods/57040)
+    * 1.5 to 1.6
+98. [Questman - Modern Quest Journal (OpenMW)](https://www.nexusmods.com/morrowind/mods/59493)
+    * 1.5 to 1.6
+99. [Best Friends Forever (OpenMW)](https://www.nexusmods.com/morrowind/mods/59384)
+    * 1.2.7 to 2.0
+100. [Additonal Baths for Sun's Dusk](https://www.nexusmods.com/morrowind/mods/57811)
+     * 2.4 to 2.5
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
