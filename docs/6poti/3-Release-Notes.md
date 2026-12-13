@@ -33,6 +33,8 @@ description: Release Notes
 19. [Cluttered Beautiful Cities of Morrowind - and Patches](https://www.nexusmods.com/morrowind/mods/60930)
 20. [Guild Banners on Vvardenfell](https://www.nexusmods.com/morrowind/mods/61161)
 21. [Simple Transmog (OpenMW)](https://www.nexusmods.com/morrowind/mods/61083)
+22. [Magic Hands (Idle Spell Effects)](https://www.nexusmods.com/morrowind/mods/60399)
+23. [Banners of the Imperial Forts and Castle for BCOM](https://www.nexusmods.com/morrowind/mods/60906)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
