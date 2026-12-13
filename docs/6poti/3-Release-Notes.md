@@ -83,7 +83,7 @@ description: Release Notes
 27. [N'Garde - Active Block and Parry (OpenMW)](https://www.nexusmods.com/morrowind/mods/58658)
     * 1.4.11 to 1.5.10
 28. [Library of Vivec Enhanced](https://www.nexusmods.com/morrowind/mods/50181)
-    * 1.6 to 1.9.9.9
+    * 1.6 to 1.9.0A
 29. [Dwemer Legacy Reforged - Arkngthunch-Sturdumz](https://www.nexusmods.com/morrowind/mods/54807)
     * 2.8.1 to 2.8.3a
 30. [Almalexia's Chamber Overhaul](https://www.nexusmods.com/morrowind/mods/52737)
@@ -91,7 +91,7 @@ description: Release Notes
 31. [OpenMW Impact Effects](https://www.nexusmods.com/morrowind/mods/55508)
     * 1.08 to 1.8b
 32. [Muffinwind Rebaked](https://www.nexusmods.com/morrowind/mods/59081)
-    * 1.71 to 1.73
+    * 1.71 to 1.75
 33. [Sorry Too Stormy - Bad Weather Service Refusal](https://www.nexusmods.com/morrowind/mods/58941)
     * 1.1 to 1.3
 34. [Merits of Service (OpenMW)](https://www.nexusmods.com/morrowind/mods/57952)
@@ -178,6 +178,34 @@ description: Release Notes
     * 1.1 to 2.0
 76. [Sorry We're Closed - Nighttime Service Refusal](https://www.nexusmods.com/morrowind/mods/56629)
     * 1.2.1 to 1.3
+77. [Baths of Vvardenfell](https://www.nexusmods.com/morrowind/mods/57893)
+    * 2.8.5 to 2.8.6
+78. [Ebonheart Underworks](https://www.nexusmods.com/morrowind/mods/47272)
+    * 1.24 to 1.26
+79. [Port Telvannis Redux - Telvanni Capital of Power](https://www.nexusmods.com/morrowind/mods/59449)
+    * 4.0 to 7.0
+80. [OAAB Grazelands](https://www.nexusmods.com/morrowind/mods/49075)
+    * 2.2 to 2.3.1
+81. [Devilish Rocky Red Mountain](https://www.nexusmods.com/morrowind/mods/53473)
+    * 2.3.6 to 2.4
+82. [Fort Ghostmoth](https://www.nexusmods.com/morrowind/mods/52300)
+    * 1.4 to 1.5
+83. [Markgran Forest (Maar Gan Forest)](https://www.nexusmods.com/morrowind/mods/53627)
+    * 2.0.6 to 2.0.7
+84. [Devilish Touch of Madness](https://www.nexusmods.com/morrowind/mods/59337)
+    * 2.2 to 2.3
+85. [Greymarch Dawn - Whispers of Jyggalag](https://www.nexusmods.com/morrowind/mods/53679)
+    * 1.2.7 to 1.3.0
+86. [Master Trainers](https://www.nexusmods.com/morrowind/mods/58935)
+    * 1.0 to 1.02
+87. [The Garden of Dreams](https://www.nexusmods.com/morrowind/mods/57831)
+    * 1.4.2 to 1.5.0
+88. [The Old Lie](https://www.nexusmods.com/morrowind/mods/58403)
+    * 1.3 to 1.4
+89. [The Search for the White Wave](https://www.nexusmods.com/morrowind/mods/52301)
+    * 1.5 to 1.7
+90. [Death and Taxes](https://www.nexusmods.com/morrowind/mods/58469)
+    * 1.3.2 to 1.3.7.1
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
