@@ -32,7 +32,7 @@ description: Release Notes
 18. [Weakness to All Weapons (OpenMW)](https://www.nexusmods.com/morrowind/mods/61121)
 19. [Cluttered Beautiful Cities of Morrowind - and Patches](https://www.nexusmods.com/morrowind/mods/60930)
 20. [Guild Banners on Vvardenfell](https://www.nexusmods.com/morrowind/mods/61161)
-21. 
+21. [Simple Transmog (OpenMW)](https://www.nexusmods.com/morrowind/mods/61083)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
@@ -233,6 +233,8 @@ description: Release Notes
     * 1.2.7 to 2.0
 100. [Additonal Baths for Sun's Dusk](https://www.nexusmods.com/morrowind/mods/57811)
      * 2.4 to 2.5
+101. [Meaningful Traps](https://www.nexusmods.com/morrowind/mods/58865)
+     * 1.1.1 to 1.2
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
