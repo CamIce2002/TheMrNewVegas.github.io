@@ -20,12 +20,19 @@ description: Release Notes
 6. [TD Bretonic Integrations](https://www.nexusmods.com/morrowind/mods/60475)
 7. [Enchanting Remastered (OpenMW)](https://www.nexusmods.com/morrowind/mods/59279)
 8. [Aegis - OnHit Shield Enchantments (OpenMW)](https://www.nexusmods.com/morrowind/mods/60588)
-9. [Arcane Miscasts](https://www.nexusmods.com/morrowind/mods/60494)
+9. [Vow of Silence](https://www.nexusmods.com/morrowind/mods/61246)
 10. [Fence it (OpenMW)](https://www.nexusmods.com/morrowind/mods/60561)
 11. [Pelagiad Quest Pack - Adanja](https://www.nexusmods.com/morrowind/mods/60644)
 12. [Menacing Creatures and Bosses - Additional Creatures](https://www.nexusmods.com/morrowind/mods/59200)
 13. [Menacing Creatures and Bosses - Dreveni Hlaren](https://www.nexusmods.com/morrowind/mods/59200)
 14. [Menacing Creatures and Bosses - Draramu Hloran](https://www.nexusmods.com/morrowind/mods/59200)
+15. [Inventory Extender Addon (OpenMW 0.52)](https://www.nexusmods.com/morrowind/mods/60889)
+16. [Gosha in the Gosha Inn](https://www.nexusmods.com/morrowind/mods/61223)
+17. [Expanded Banking (OpenMW)](https://www.nexusmods.com/morrowind/mods/61248)
+18. [Weakness to All Weapons (OpenMW)](https://www.nexusmods.com/morrowind/mods/61121)
+19. [Cluttered Beautiful Cities of Morrowind - and Patches](https://www.nexusmods.com/morrowind/mods/60930)
+20. [Guild Banners on Vvardenfell](https://www.nexusmods.com/morrowind/mods/61161)
+21. 
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
