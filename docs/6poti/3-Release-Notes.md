@@ -67,7 +67,7 @@ description: Release Notes
 19. [Casimir's Legacy](https://www.nexusmods.com/morrowind/mods/59175)
     * 1.0 to 1.01
 20. [Diverse Draugrs](https://www.nexusmods.com/morrowind/mods/56176)
-    * 1.9 to 1.9.4
+    * 1.9 to 1.9.5
 21. [Telvanni Mouth Robes](https://www.nexusmods.com/morrowind/mods/60244)
     * 2.0 to 4.0
 22. [Inventory Camera (OpenMW)](https://www.nexusmods.com/morrowind/mods/59968)
@@ -206,6 +206,16 @@ description: Release Notes
     * 1.5 to 1.7
 90. [Death and Taxes](https://www.nexusmods.com/morrowind/mods/58469)
     * 1.3.2 to 1.3.7.1
+91. [Devilish Thu'um (OpenMW)](https://www.nexusmods.com/morrowind/mods/58813)
+    * 1.2 to 1.3
+92. [Diverse Scribs](https://www.nexusmods.com/morrowind/mods/56176)
+    * 1.0 to 2.1
+93. [Romance Dagoth Ur](https://www.nexusmods.com/morrowind/mods/58423)
+    * 5.0 to 5.1
+94. [Hist Helms - More Argonian Shaped Helms](https://www.nexusmods.com/morrowind/mods/56764)
+    * 1.0.1 to 1.0.2
+95. [Telvanni Magister Robes](https://www.nexusmods.com/morrowind/mods/60106)
+    * 3.0 to 3
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
