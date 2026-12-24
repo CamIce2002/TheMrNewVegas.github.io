@@ -18,7 +18,7 @@ description: Release Notes
 4. [Akadayna - An Indoril Tower Player Home](https://www.nexusmods.com/morrowind/mods/60485)
 5. [Enchanting Remastered (OpenMW)](https://www.nexusmods.com/morrowind/mods/59279)
 6. [TD Bretonic Integrations](https://www.nexusmods.com/morrowind/mods/60475)
-7. [Enchanting Remastered (OpenMW)](https://www.nexusmods.com/morrowind/mods/59279)
+7. [Banners of the Imperial Forts and Castle for BCOM](https://www.nexusmods.com/morrowind/mods/60906)
 8. [Aegis - OnHit Shield Enchantments (OpenMW)](https://www.nexusmods.com/morrowind/mods/60588)
 9. [Vow of Silence](https://www.nexusmods.com/morrowind/mods/61246)
 10. [Fence it (OpenMW)](https://www.nexusmods.com/morrowind/mods/60561)
@@ -34,7 +34,7 @@ description: Release Notes
 20. [Guild Banners on Vvardenfell](https://www.nexusmods.com/morrowind/mods/61161)
 21. [Simple Transmog (OpenMW)](https://www.nexusmods.com/morrowind/mods/61083)
 22. [Magic Hands (Idle Spell Effects)](https://www.nexusmods.com/morrowind/mods/60399)
-23. [Banners of the Imperial Forts and Castle for BCOM](https://www.nexusmods.com/morrowind/mods/60906)
+23. 
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
@@ -42,7 +42,7 @@ description: Release Notes
 2. [S4V3R - Simple Automatic Saves](https://www.nexusmods.com/morrowind/mods/59665)
    * 1.4 to 1.5
 3. [(OpenMW) UI Toolkit](https://www.nexusmods.com/morrowind/mods/60303)
-   * 1.1 to 1.4.17
+   * 1.1 to 1.4.19
 4. [Tamriel Rebuilt](https://www.nexusmods.com/morrowind/mods/42145)
    * 26.08.23 to 26.11.19
 5. [Unique Velothi Interiors](https://www.nexusmods.com/morrowind/mods/57515)
@@ -50,7 +50,7 @@ description: Release Notes
 6. [Diverse Blood OpenMW Lua](https://www.nexusmods.com/morrowind/mods/59776)
    * 2.4 to 2.4.2
 7. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
-   * 1.15c to 1.16d
+   * 1.15c to 1.17
 8. [Voice of the Nerevarine - Vanilla Voicelines (OpenMW)](https://www.nexusmods.com/morrowind/mods/59486)
    * 3.22 to 3.23
 9. [Better Balanced Taunt and Persuasion (BBTaP) (OpenMW)](https://www.nexusmods.com/morrowind/mods/58903)
@@ -58,19 +58,19 @@ description: Release Notes
 10. [Ultimate Umbra](https://www.nexusmods.com/morrowind/mods/58973)
     * 2.1 to 2.2
 11. [(OpenMW) Alchemy Redone](https://www.nexusmods.com/morrowind/mods/59559)
-    * 2.0.1 to 2.0.5
+    * 2.0.1 to 2.0.6
 12. [Basic Chargen - Alternate Start](https://www.nexusmods.com/morrowind/mods/57525)
     * 3.10 to 3.11
 13. [Brute Force - Lockpicking for Barbarians (OpenMW)](https://www.nexusmods.com/morrowind/mods/57841)
     * 2.0.1 to 2.0.3
 14. [Fresh Loot (OpenMW)](https://www.nexusmods.com/morrowind/mods/56005)
-    * 3.5.4 to 3.9.2
+    * 3.5.4 to 3.9.3
 15. [Harsh Measures (OpenMW)](https://www.nexusmods.com/morrowind/mods/60316)
     * 1.02 to 1.1.4
 16. [Iron Fist for OpenMW](https://www.nexusmods.com/morrowind/mods/57619)
     * 3.1 to 3.2.1
 17. [Fair Care (OpenMW)](https://www.nexusmods.com/morrowind/mods/55293)
-    * 5.0.6 to 5.7
+    * 5.0.6 to 5.7.1
 18. [(OpenMW) Interactions Animated](https://www.nexusmods.com/morrowind/mods/59117)
     * 1.2.3 to 1.2.6.1
 19. [Casimir's Legacy](https://www.nexusmods.com/morrowind/mods/59175)
@@ -90,7 +90,7 @@ description: Release Notes
 26. [Interesting Outfits - Cultists](https://www.nexusmods.com/morrowind/mods/51922)
     * 2.6.4 to 2.6.5
 27. [N'Garde - Active Block and Parry (OpenMW)](https://www.nexusmods.com/morrowind/mods/58658)
-    * 1.4.11 to 1.5.10
+    * 1.4.11 to 1.6.2
 28. [Library of Vivec Enhanced](https://www.nexusmods.com/morrowind/mods/50181)
     * 1.6 to 1.9.0A
 29. [Dwemer Legacy Reforged - Arkngthunch-Sturdumz](https://www.nexusmods.com/morrowind/mods/54807)
@@ -120,7 +120,7 @@ description: Release Notes
 41. [The Soggy Muffin](https://www.nexusmods.com/morrowind/mods/56717)
     * 2.96 to 2.98
 42. [Follower Detection Util (OpenMW)](https://www.nexusmods.com/morrowind/mods/58053)
-    * 2.0 to 3.1
+    * 2.0 to 3.1.1
 43. [Static Switching System](https://www.nexusmods.com/morrowind/mods/57282)
     * 1.0 to 1.1
 44. [Distant Landscapes of Tamriel](https://www.nexusmods.com/morrowind/mods/58155)
@@ -130,7 +130,7 @@ description: Release Notes
 46. [Patch for Purists](https://www.nexusmods.com/morrowind/mods/45096)
     * 5.0.6 to 5.0.7
 47. [(OpenMW) Leave The Lights Off](https://www.nexusmods.com/morrowind/mods/57510)
-    * 3.1 to 3.3
+    * 3.1 to 3.4
 49. [OpenMW Visible Rings](https://www.nexusmods.com/morrowind/mods/55623)
     * 1.07a to 1.10
 50. [OpenMW Impact Effects Patch](https://www.nexusmods.com/morrowind/mods/56176)
@@ -140,7 +140,7 @@ description: Release Notes
 52. [(OpenMW) Everyday Life of Caius Cosades](https://www.nexusmods.com/morrowind/mods/59345)
     * 1.1 to 1.2.0.2
 53. [Harder Better Faster Stronger (HBFS) (OpenMW)](https://www.nexusmods.com/morrowind/mods/55542)
-    * 3.0.2 to 3.2.2
+    * 3.0.2 to 3.2.3
 54. [Menacing Creatures and Bosses - Base Creatures](https://www.nexusmods.com/morrowind/mods/59200)
     * 1.3 to 1.3.1
 55. [Menacing Creatures and Bosses - TR & PT Creatures](https://www.nexusmods.com/morrowind/mods/59200)
@@ -148,7 +148,7 @@ description: Release Notes
 56. [(OpenMW) Disenchanting](https://www.nexusmods.com/morrowind/mods/57068)
     * 4.5 to 4.6
 57. [(OpenMW) Crafting Framework](https://www.nexusmods.com/morrowind/mods/57247)
-    * 5.0 to 5.1
+    * 5.0 to 5.2
 58. [(OpenMW) Simply Mining](https://www.nexusmods.com/morrowind/mods/57177)
     * 2.9 to 3.0
 59. [(OpenMW) Dangers of Broken Artifacts](https://www.nexusmods.com/morrowind/mods/58356)
@@ -158,13 +158,13 @@ description: Release Notes
 61. [Follower Commands (OpenMW](https://www.nexusmods.com/morrowind/mods/58818)
     * 1.1.3 to 1.2
 62. [Friendlier Fire (OpenMW)](https://www.nexusmods.com/morrowind/mods/57975)
-    * 2.5 to 3.0
+    * 2.5 to 3.0.1
 63. [(OpenMW) Illegal Necromancy](https://www.nexusmods.com/morrowind/mods/58335)
     * 1.4 to 1.5.1.1
 64. [Make a Profit (OpenMW)](https://www.nexusmods.com/morrowind/mods/58836)
     * 1.1 to 2.1
 65. [Sun's Dusk - Needs and Survival (OpenMW)](https://www.nexusmods.com/morrowind/mods/57526)
-    * 1.9.9 to 1.10.2
+    * 1.9.9 to 1.10.5
 66. [Take Cover (OpenMW)](https://www.nexusmods.com/morrowind/mods/54976)
     * 1.7.1 to 2.0.2
 67. [Unofficial Tamriel Rebuilt Spells (OpenMW 0.51)](https://www.nexusmods.com/morrowind/mods/58693)
@@ -188,7 +188,7 @@ description: Release Notes
 76. [Sorry We're Closed - Nighttime Service Refusal](https://www.nexusmods.com/morrowind/mods/56629)
     * 1.2.1 to 1.3
 77. [Baths of Vvardenfell](https://www.nexusmods.com/morrowind/mods/57893)
-    * 2.8.5 to 2.8.6
+    * 2.8.5 to 2.8.7.2
 78. [Ebonheart Underworks](https://www.nexusmods.com/morrowind/mods/47272)
     * 1.24 to 1.26
 79. [Port Telvannis Redux - Telvanni Capital of Power](https://www.nexusmods.com/morrowind/mods/59449)
@@ -214,7 +214,7 @@ description: Release Notes
 89. [The Search for the White Wave](https://www.nexusmods.com/morrowind/mods/52301)
     * 1.5 to 1.7
 90. [Death and Taxes](https://www.nexusmods.com/morrowind/mods/58469)
-    * 1.3.2 to 1.3.7.1
+    * 1.3.2 to 1.3.8
 91. [Devilish Thu'um (OpenMW)](https://www.nexusmods.com/morrowind/mods/58813)
     * 1.2 to 1.3
 92. [Diverse Scribs](https://www.nexusmods.com/morrowind/mods/56176)
@@ -232,11 +232,23 @@ description: Release Notes
 98. [Questman - Modern Quest Journal (OpenMW)](https://www.nexusmods.com/morrowind/mods/59493)
     * 1.5 to 1.6
 99. [Best Friends Forever (OpenMW)](https://www.nexusmods.com/morrowind/mods/59384)
-    * 1.2.7 to 2.0
+    * 1.2.7 to 3.0
 100. [Additonal Baths for Sun's Dusk](https://www.nexusmods.com/morrowind/mods/57811)
      * 2.4 to 2.5
 101. [Meaningful Traps](https://www.nexusmods.com/morrowind/mods/58865)
      * 1.1.1 to 1.2
+102. [H3lp Yours3lf - OpenMW Helper Interfaces](https://www.nexusmods.com/morrowind/mods/56417)
+     * 0.82 to 0.9
+103. [S3maphore - Music That Moves With the World](https://www.nexusmods.com/morrowind/mods/56836)
+     * 0.963 to 1.0
+104. [(Open MW) Hidden Traps](https://www.nexusmods.com/morrowind/mods/59667)
+     * 1.0.4 to 1.0.5
+105. [Spell Tomes - Magic Books of Morrowind to Study and Cast To](https://www.nexusmods.com/morrowind/mods/57432)
+     * 2.5 to 2.7
+106. [Utility Spells (OpenMW 0.51)](https://www.nexusmods.com/morrowind/mods/58288)
+     * 1.6 to 1.7
+107. [(OpenMW 0.49) Floating Healthbars](https://www.nexusmods.com/morrowind/mods/54954)
+     * 2.0 to 2.1
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
@@ -363,7 +375,7 @@ description: Release Notes
 11. [Utility Spells (OpenMW 0.51)](https://www.nexusmods.com/morrowind/mods/58288)
     * 1.5 to 1.6
 12. [OpenMW Holidays and Birthdays](https://www.nexusmods.com/morrowind/mods/58281)
-    * 1.4 to 1.5.7
+    * 1.4 to 1.5.8
 13. [Pet the Scribs - Lua Edition (OpenMW)](https://www.nexusmods.com/morrowind/mods/58294)
     * 2.1.1 to 2.2
 14. [Vampire Hunters](https://www.nexusmods.com/morrowind/mods/57367)
@@ -545,7 +557,7 @@ description: Release Notes
 102. [Community Traits Ported (OpenMW) - The Wretched and The Weird](https://www.nexusmods.com/morrowind/mods/58704)
      * 1.1.11 to 2.0
 103. [Baths of Vvardenfell](https://www.nexusmods.com/morrowind/mods/57893)
-     * 2.7.9 to 2.8.4
+     * 2.7.9 to 2.8.5
 104. [Justice for Khartag (J.F.K.)](https://www.nexusmods.com/morrowind/mods/49832)
      * 1.6.1 to 1.7
 105. [OAAB - Tombs and Towers Separated](https://www.nexusmods.com/morrowind/mods/59402)
