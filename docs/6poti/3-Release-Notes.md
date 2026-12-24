@@ -34,7 +34,11 @@ description: Release Notes
 20. [Guild Banners on Vvardenfell](https://www.nexusmods.com/morrowind/mods/61161)
 21. [Simple Transmog (OpenMW)](https://www.nexusmods.com/morrowind/mods/61083)
 22. [Magic Hands (Idle Spell Effects)](https://www.nexusmods.com/morrowind/mods/60399)
-23. 
+23. [I Have a Mouth and I Don't Have to Scream (OpenMW)](https://www.nexusmods.com/morrowind/mods/61350)
+24. [Vzoltef's Rest and the Lost Aberchirder](https://www.nexusmods.com/morrowind/mods/60596)
+25. [Adrift Apprentice - Seyda Neen Guild of Mages](https://www.nexusmods.com/morrowind/mods/61368)
+26. [Don't Sell That S'wit - Marked Quest Items (OpenMW)](https://www.nexusmods.com/morrowind/mods/60372)
+27. [Sensible Respawn (OpenMW)](https://www.nexusmods.com/morrowind/mods/61288)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
