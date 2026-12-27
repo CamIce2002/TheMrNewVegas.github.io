@@ -39,6 +39,8 @@ description: Release Notes
 25. [Adrift Apprentice - Seyda Neen Guild of Mages](https://www.nexusmods.com/morrowind/mods/61368)
 26. [Don't Sell That S'wit - Marked Quest Items (OpenMW)](https://www.nexusmods.com/morrowind/mods/60372)
 27. [Sensible Respawn (OpenMW)](https://www.nexusmods.com/morrowind/mods/61288)
+28. [Light Hotkey (OpenMW)](https://www.nexusmods.com/morrowind/mods/60740)
+29. [(OpenMW Yet Another Quickcast](https://www.nexusmods.com/morrowind/mods/60450)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
@@ -164,7 +166,7 @@ description: Release Notes
 62. [Friendlier Fire (OpenMW)](https://www.nexusmods.com/morrowind/mods/57975)
     * 2.5 to 3.0.1
 63. [(OpenMW) Illegal Necromancy](https://www.nexusmods.com/morrowind/mods/58335)
-    * 1.4 to 1.5.1.1
+    * 1.4 to 1.5.1.2
 64. [Make a Profit (OpenMW)](https://www.nexusmods.com/morrowind/mods/58836)
     * 1.1 to 2.1
 65. [Sun's Dusk - Needs and Survival (OpenMW)](https://www.nexusmods.com/morrowind/mods/57526)
@@ -260,6 +262,7 @@ description: Release Notes
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
 2. [Indoril and Her Hand Armor Privileges - OpenMW](https://www.nexusmods.com/morrowind/mods/57666)
 3. [Tamriel ReBalanced - Deadlier Denizens](https://www.nexusmods.com/morrowind/mods/60060)
+4. [(OpenMW) Worthless Soulgems](https://www.nexusmods.com/morrowind/mods/57073)
 
 ## POTI 2.4 - 09-26-2026
 
