@@ -7,7 +7,7 @@ description: Release Notes
 
 # Releases (Newest to Oldest)  
 
-## POTI 2.4.1 - 12-XX-2026
+## POTI 2.4.1 - 12-27-2026
 
 ### Save Safe? Yes
 
