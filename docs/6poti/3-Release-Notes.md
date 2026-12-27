@@ -229,8 +229,8 @@ description: Release Notes
     * 5.0 to 5.1
 94. [Hist Helms - More Argonian Shaped Helms](https://www.nexusmods.com/morrowind/mods/56764)
     * 1.0.1 to 1.0.2
-95. [Telvanni Magister Robes](https://www.nexusmods.com/morrowind/mods/60106)
-    * 3.0 to 3
+95. [Telvanni Magister Robes - TR Addon](https://www.nexusmods.com/morrowind/mods/60106)
+    * 3.0 to 4.0
 96. [OpenMW Animated Pickup and Shop Around](https://www.nexusmods.com/morrowind/mods/54585)
     * 1.29a to 1.30a
 97. [Photo Mode for OpenMW](https://www.nexusmods.com/morrowind/mods/57040)
@@ -257,6 +257,8 @@ description: Release Notes
      * 2.0 to 2.1
 108. [Disobedient Summons (OpenMW)](https://www.nexusmods.com/morrowind/mods/58542)
      * 1.2.2 to 2.0
+109. [Debtor Background (OpenMW)](https://www.nexusmods.com/morrowind/mods/58863)
+     * 1.1 to 1.2
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
