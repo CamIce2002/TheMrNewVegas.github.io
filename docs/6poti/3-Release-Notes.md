@@ -146,7 +146,7 @@ description: Release Notes
 53. [Harder Better Faster Stronger (HBFS) (OpenMW)](https://www.nexusmods.com/morrowind/mods/55542)
     * 3.0.2 to 3.2.3
 54. [Menacing Creatures and Bosses - Base Creatures](https://www.nexusmods.com/morrowind/mods/59200)
-    * 1.3 to 1.3.1
+    * 1.3 to 1.3.3
 55. [Menacing Creatures and Bosses - TR & PT Creatures](https://www.nexusmods.com/morrowind/mods/59200)
     * 1.3 to 1.3.3
 56. [(OpenMW) Disenchanting](https://www.nexusmods.com/morrowind/mods/57068)
@@ -253,6 +253,8 @@ description: Release Notes
      * 1.6 to 1.7
 107. [(OpenMW 0.49) Floating Healthbars](https://www.nexusmods.com/morrowind/mods/54954)
      * 2.0 to 2.1
+108. [Disobedient Summons (OpenMW)](https://www.nexusmods.com/morrowind/mods/58542)
+     * 1.2.2 to 2.0
 
 **Removed**
 1. [SM Telvanni Ceremonial Robe](https://www.nexusmods.com/morrowind/mods/55346)
