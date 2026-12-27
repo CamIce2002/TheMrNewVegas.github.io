@@ -40,7 +40,7 @@ description: Release Notes
 26. [Don't Sell That S'wit - Marked Quest Items (OpenMW)](https://www.nexusmods.com/morrowind/mods/60372)
 27. [Sensible Respawn (OpenMW)](https://www.nexusmods.com/morrowind/mods/61288)
 28. [Light Hotkey (OpenMW)](https://www.nexusmods.com/morrowind/mods/60740)
-29. [(OpenMW Yet Another Quickcast](https://www.nexusmods.com/morrowind/mods/60450)
+29. [(OpenMW) Yet Another Quickcast](https://www.nexusmods.com/morrowind/mods/60450)
    
 **Updated**
 1. [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
