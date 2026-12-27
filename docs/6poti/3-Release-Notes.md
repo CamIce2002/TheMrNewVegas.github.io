@@ -265,6 +265,7 @@ description: Release Notes
 2. [Indoril and Her Hand Armor Privileges - OpenMW](https://www.nexusmods.com/morrowind/mods/57666)
 3. [Tamriel ReBalanced - Deadlier Denizens](https://www.nexusmods.com/morrowind/mods/60060)
 4. [(OpenMW) Worthless Soulgems](https://www.nexusmods.com/morrowind/mods/57073)
+5. [Horiz0n - OpenMW View Distance Manager](https://www.nexusmods.com/morrowind/mods/59668)
 
 ## POTI 2.4 - 09-26-2026
 
