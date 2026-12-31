@@ -12,7 +12,10 @@ description: Release Notes
 ### Save Safe?
 
 **Added**
-
+1. [Cohle Cuts - Interface Reimagined Edit](https://www.nexusmods.com/morrowind/mods/60869)
+2. [Smart Potion Hotkeys (OpenMW)](https://www.nexusmods.com/morrowind/mods/58571)
+3. [Better Bars - Top-Right Larger Minimap Preset](https://www.nexusmods.com/morrowind/mods/56044)
+   
 **Updated**
 1. [Boons and Burdens - OpenMW Background Pack](https://www.nexusmods.com/morrowind/mods/59130)
    * 3.1 to 3.1.1
