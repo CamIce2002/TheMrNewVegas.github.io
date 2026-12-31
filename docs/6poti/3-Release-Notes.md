@@ -14,7 +14,23 @@ description: Release Notes
 **Added**
 
 **Updated**
-
+1. [Boons and Burdens - OpenMW Background Pack](https://www.nexusmods.com/morrowind/mods/59130)
+   * 3.1 to 3.1.1
+2. [Fresh Loot (OpenMW)](https://www.nexusmods.com/morrowind/mods/56005)
+   * 3.9.3 to 3.9.4
+3. [Stranger in a Hostile Land (OpenMW)](https://www.nexusmods.com/morrowind/mods/59550)
+   * 1.2 to 1.2.1
+4. [Simple Transmog (OpenMW)](https://www.nexusmods.com/morrowind/mods/61083)
+   * 1.0.2 to 1.0.3
+5. [Inventory Camera (OpenMW)](https://www.nexusmods.com/morrowind/mods/59968)
+   * 3.1 to 3.2
+6. [(OpenMW) Consuming Animated](https://www.nexusmods.com/morrowind/mods/59069)
+   * 2.1 to 2.1.1
+7. [OpenMW Dynamic Animations](https://www.nexusmods.com/morrowind/mods/57633)
+   * 1.17 to 1.17a
+8. [Bullseye - Marksman Overhaul (OpenMW)](https://www.nexusmods.com/morrowind/mods/58511)
+   * 1.3.9 to 1.4
+     
 **Removed**
 
 ## POTI 2.4.1 - 12-27-2026
