@@ -33,6 +33,10 @@ description: Release Notes
    * 1.17 to 1.17a
 8. [Bullseye - Marksman Overhaul (OpenMW)](https://www.nexusmods.com/morrowind/mods/58511)
    * 1.3.9 to 1.4
+9. [Adrift Apprentice - Seyda Neen Guild of Mages](https://www.nexusmods.com/morrowind/mods/61368)
+   * 1.0 to 1.01
+10. [Fair Care (OpenMW)](https://www.nexusmods.com/morrowind/mods/55293)
+    * 5.7.1 to 5.8.2
      
 **Removed**
 
